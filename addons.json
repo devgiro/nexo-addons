@@ -1,0 +1,4 @@
+{
+  "catalog": "{\"kind\":\"nexo-addons\",\"addons\":[{\"id\":\"whatsapp\",\"name\":\"WhatsApp\",\"version\":\"0.2.2\",\"api\":1,\"provides\":[\"whatsapp\"],\"platforms\":[\"win32\",\"darwin\",\"linux\"],\"url\":\"https://github.com/devgiro/nexo-addons/releases/download/whatsapp-v0.2.2/whatsapp-0.2.2.zip\",\"size\":2012039,\"sha512\":\"983188a52724de869b28d9f4f6e72e890f1d1c233a5f43590806cf4dfbaf545a1107d37840b3c3c35cbf68b11e91241e385cecf7016bf3120b12111c24fa8b1b\"}]}",
+  "signature": "AV7imwIJ751SYVyI/jdEJugTEwJreYKRxwHx8VmySOQGuL8N8fehzjRr+DhMXqrpujeTIBfZxPchniFudrjvCg=="
+}
